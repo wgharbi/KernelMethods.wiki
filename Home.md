@@ -12,3 +12,4 @@ Autre liens :
 - http://www.face-rec.org/algorithms/Kernel/kernelPCA_scholkopf.pdf
 - https://www.youtube.com/watch?v=_PwhiWxHK8o
 - http://tullo.ch/articles/svm-py/
+- http://cvxopt.org/userguide/coneprog.html
