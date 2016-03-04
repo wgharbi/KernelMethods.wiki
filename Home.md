@@ -11,4 +11,4 @@ Autre liens :
 - http://sebastianraschka.com/Articles/2014_kernel_pca.html
 - http://www.face-rec.org/algorithms/Kernel/kernelPCA_scholkopf.pdf
 - https://www.youtube.com/watch?v=_PwhiWxHK8o
-
+- http://tullo.ch/articles/svm-py/
